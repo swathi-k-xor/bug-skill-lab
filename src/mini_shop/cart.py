@@ -43,4 +43,4 @@ def checkout_total(
     amount = subtotal(lines)
     discounted_amount = amount - discount_amount(amount, discount_percent)
     before_tax = discounted_amount + shipping_cost(discounted_amount)
-    return round(before_tax * (1 + tax_rate), 2)
+    return round(before_tax * tax_rate, 2)
