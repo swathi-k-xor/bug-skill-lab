@@ -1,0 +1,8 @@
+[project]
+name = "bug-skill-lab"
+version = "0.1.0"
+description = "A deliberately buggy project for practicing Copilot agent skills"
+requires-python = ">=3.10"
+
+[tool.unittest]
+test-dir = "tests"
